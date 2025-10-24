@@ -1,0 +1,56 @@
+body {
+  font-family: 'Arial', sans-serif;
+  padding: 15px;
+  width: 350px;
+  max-height: 500px;
+  overflow-y: auto;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 10px;
+}
+h1 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+h2 {
+  font-size: 16px;
+  margin-top: 15px;
+  margin-bottom: 8px;
+  border-bottom: 2px solid rgba(255,255,255,0.3);
+  padding-bottom: 5px;
+}
+#collection div,
+#leaderboard div,
+#toyCollection div {
+  margin: 6px 0;
+  padding: 8px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 5px;
+  backdrop-filter: blur(10px);
+}
+#collection div:hover,
+#leaderboard div:hover,
+#toyCollection div:hover {
+  background: rgba(255,255,255,0.2);
+  transform: translateX(5px);
+  transition: all 0.3s ease;
+}
+.toy-item {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+}
+.toy-item img {
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.3);
+}
+.rarity-item {
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.leaderboard-item {
+  font-weight: bold;
+}
